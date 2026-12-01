@@ -1,0 +1,9 @@
+mcp<2
+bilibili-api-python
+aiohttp
+brotlicffi
+requests
+pydantic
+tabulate
+flask
+faster-whisper
